@@ -1,10 +1,9 @@
 class Dog:
-    def __init__(self,name):
+    def __init__(self,name,age,address):
         self.name= name
+        self.age= age
+        self.address= address
 
     def display_name(self):
-        return f"Dog name is {self.name}"
+        print(f"Dog name is {self.name} whose age is {self.age} lives in  {self.address}")
     
-class Friendly:
-    def greef(self):
-        print("Hello, friend!")

@@ -1,14 +1,13 @@
-from parent import Dog,Friendly # Importing the Parent class
+from parent import Dog # Importing the Parent class
 
 class Labrador(Dog):  # Child class inheriting from Dog (Parent class)
-     def sound(self):
-         print("Labrador woofs")
+     def __init__(self, name, age, address, color):
+         super().__init__(name, age, address)  # Calling the parent class constructor
+         self.color = color
 
-class GuideDog(Labrador):
-    def guide(self):
-        print(f"{self.name} Guides the way!")
+     def display_info(self):
+                print(f"color of dog is {self.color}")
 
-# Multiple Inheritance
-class GoldenRetriever(Dog, Friendly):
-    def sound(self):
-        print("Golden Retriever Barks")
+
+
+

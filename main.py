@@ -1,14 +1,5 @@
-from child import Labrador,GuideDog,GoldenRetriever
+from child import Labrador
 
-lab=Labrador("Buddy")
-print(lab.display_name())
-lab.sound()
-
-guide_dog = GuideDog("Max")
-guide_dog.display_name()
-guide_dog.guide()
-
-retriever = GoldenRetriever("Charlie")
-retriever.display_name()
-retriever.greef()
-retriever.sound()
+dog=Labrador("Rocky",5,"New York","Black")
+dog.display_name()
+dog.display_info()
